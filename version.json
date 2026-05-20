@@ -1,14 +1,11 @@
 {
-    "api":  1,
-    "product":  "NexusAC",
-    "latest":  "1.1.1",
-    "channel":  "stable",
-    "download":  "https://github.com/Rotxeein/nac-updates/releases/latest",
-    "changelog":  [
-                      "Bumped stable release metadata to v1.1.1.",
-                      "Includes the latest false-positive and stability fixes."
-                  ],
-    "message":  "A new NexusAC version is available.",
-    "critical":  false,
-    "publishedAt":  "2026-05-20"
+  "api": 1,
+  "product": "NexusAC",
+  "latest": "1.1.1",
+  "channel": "stable",
+  "download": "https://builtbybit.com/resources/nexus-anticheat.104761/",
+  "changelog": [],
+  "message": "",
+  "critical": false,
+  "publishedAt": "2026-05-20"
 }
