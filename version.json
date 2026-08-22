@@ -1,11 +1,11 @@
 {
   "api": 1,
   "product": "NexusAC",
-  "latest": "1.1.1",
+  "latest": "2.0",
   "channel": "stable",
   "download": "https://builtbybit.com/resources/nexus-anticheat.104761/",
   "changelog": [],
   "message": "",
   "critical": false,
-  "publishedAt": "2026-05-20"
+  "publishedAt": "2026-08-22"
 }
